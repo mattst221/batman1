@@ -1,0 +1,27 @@
+body{
+    background-color: black;
+    color: aqua
+}
+
+.outline{
+    border: 2px black outset;
+}
+
+div{
+    border: 2px purple solid;
+}
+
+img{
+    width: 100%;
+    display: block;
+}
+
+.horizontal-container{
+    display: flex;
+}
+.width1{
+    flex: 1;
+}
+.width2{
+    flex: 2;
+}
